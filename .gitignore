@@ -1,0 +1,14 @@
+.venv/
+.venv-libs/
+test_venv/
+usr/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.log
+gui_preferences.json*
+messages.txt
+proxies.txt
+.env*

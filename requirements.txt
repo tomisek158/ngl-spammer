@@ -1,0 +1,4 @@
+PyQt6>=6.8,<7
+httpx>=0.28,<0.29
+pypresence>=4.3,<5
+yt-dlp[default]>=2026.12.6
